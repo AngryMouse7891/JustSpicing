@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "just_spicing",
+  "version": "1.0.0",
+  "name": "Just Spicin'",
+  "authors": [
+    "MCreator"
+  ],
+  "contact": {
+    "homepage": "https://mcreator.net",
+    "sources": ""
+  },
+  "license": "Not specified",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.mcreator.justspicing.JustSpicingMod"
+    ],
+    "client": [
+      "net.mcreator.justspicing.JustSpicingModClient"
+    ]
+  },
+  "accessWidener": "just_spicing.accesswidener",
+  "mixins": [
+    "just_spicing.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
