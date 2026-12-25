@@ -5,6 +5,8 @@ import org.apache.logging.log4j.LogManager;
 
 import net.minecraft.server.TickTask;
 
+import net.mcreator.justspicing.init.JustSpicingModTabs;
+import net.mcreator.justspicing.init.JustSpicingModItems;
 import net.mcreator.justspicing.init.JustSpicingModFeatures;
 
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
@@ -24,6 +26,8 @@ public class JustSpicingMod implements ModInitializer {
 		// Start of user code block mod constructor
 		// End of user code block mod constructor
 		LOGGER.info("Initializing JustSpicingMod");
+		JustSpicingModItems.load();
+		JustSpicingModTabs.load();
 		JustSpicingModFeatures.load();
 		tick();
 		// Start of user code block mod init

@@ -1,11 +1,122 @@
 {
-  "mod_elements": [],
+  "mod_elements": [
+    {
+      "name": "SpicedRawBeef",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "spiced_raw_beef",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/justspicing/item/SpicedRawBeefItem.java",
+          "src/main/resources/assets/just_spicing/models/item/spiced_raw_beef.json"
+        ]
+      }
+    },
+    {
+      "name": "SpicedCookBeef",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "spiced_cook_beef",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/justspicing/item/SpicedCookBeefItem.java",
+          "src/main/resources/assets/just_spicing/models/item/spiced_cook_beef.json"
+        ]
+      }
+    },
+    {
+      "name": "SpiceBottle",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "spice_bottle",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/just_spicing/models/item/spice_bottle.json",
+          "src/main/java/net/mcreator/justspicing/item/SpiceBottleItem.java"
+        ]
+      }
+    },
+    {
+      "name": "JustSpicing",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "just_spicing",
+      "metadata": {
+        "files": []
+      }
+    }
+  ],
   "variable_elements": [],
   "sound_elements": [],
-  "tag_elements": {},
+  "tag_elements": {
+    "ITEMS:minecraft:meat": [
+      "~SpicedCookBeef@CUSTOM:SpicedCookBeef",
+      "~SpicedRawBeef@CUSTOM:SpicedRawBeef"
+    ]
+  },
   "tab_element_order": {},
   "language_map": {
-    "en_us": {}
+    "en_us": {
+      "item.just_spicing.spiced_raw_beef": "Spiced Raw Beef",
+      "item.just_spicing.spiced_cook_beef": "Spiced Cooked Beef",
+      "item.just_spicing.spice_bottle": "Spice Bottle",
+      "item_group.just_spicing.just_spicing": "Just Spicin\u0027"
+    },
+    "zh_cn": {
+      "item.just_spicing.spiced_raw_beef": "腌制的生牛肉",
+      "item.just_spicing.spiced_cook_beef": "腌制的熟牛肉",
+      "item.just_spicing.spice_bottle": "Spice Bottle",
+      "item_group.just_spicing.just_spicing": "Just Spicin\u0027"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mcreator/justspicing/init/JustSpicingModItems.java",
+      "src/main/java/net/mcreator/justspicing/mixin/ItemStackMixin.java",
+      "src/main/java/net/mcreator/justspicing/mixin/LivingEntityMixin.java",
+      "src/main/java/net/mcreator/justspicing/mixin/PlayerSleepMixin.java",
+      "src/main/java/net/mcreator/justspicing/init/JustSpicingModEnchantmentPower.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/resources/just_spicing.accesswidener",
+      "src/main/java/net/mcreator/justspicing/mixin/TamableAnimalMixin.java",
+      "src/main/java/net/mcreator/justspicing/mixin/MinecraftAttackMixin.java",
+      "src/main/java/net/mcreator/justspicing/mixin/EnchantmentMenuMixin.java",
+      "src/main/java/net/mcreator/justspicing/mixin/PlayerEventsMixin.java",
+      "src/main/java/net/mcreator/justspicing/JustSpicingModClient.java",
+      "src/main/java/net/mcreator/justspicing/init/JustSpicingModTabs.java",
+      "src/main/java/net/mcreator/justspicing/mixin/ExperienceOrbMixin.java",
+      "src/main/java/net/mcreator/justspicing/mixin/CropGrowthMixin.java",
+      "src/main/java/net/mcreator/justspicing/mixin/MobMixin.java",
+      "src/main/java/net/mcreator/justspicing/mixin/PlayerAdvancementsMixin.java",
+      "src/main/java/net/mcreator/justspicing/JustSpicingMod.java",
+      "src/main/java/net/mcreator/justspicing/mixin/MinecraftUseItemMixin.java",
+      "src/main/java/net/mcreator/justspicing/item/CraftingRemainderSetter.java",
+      "src/main/java/net/mcreator/justspicing/mixin/CommandManagerMixin.java",
+      "src/main/java/net/mcreator/justspicing/mixin/EntityDimensionMixin.java",
+      "src/main/java/net/mcreator/justspicing/mixin/HoeItemMixin.java",
+      "src/main/java/net/mcreator/justspicing/mixin/ExplosionMixin.java",
+      "src/main/resources/just_spicing.mixins.json",
+      "src/main/java/net/mcreator/justspicing/init/JustSpicingModDispenseBehaviors.java",
+      "src/main/java/net/mcreator/justspicing/mixin/SaplingGrowthMixin.java",
+      "src/main/java/net/mcreator/justspicing/init/JustSpicingModFeatures.java",
+      "src/main/java/net/mcreator/justspicing/mixin/ItemEntityMixin.java",
+      "src/main/java/net/mcreator/justspicing/mixin/PlayerCriticalMixin.java",
+      "src/main/java/net/mcreator/justspicing/mixin/ResultSlotMixin.java",
+      "src/main/java/net/mcreator/justspicing/mixin/FishingHookMixin.java",
+      "src/main/java/net/mcreator/justspicing/mixin/FarmBlockMixin.java",
+      "src/main/java/net/mcreator/justspicing/mixin/EntityThunderMixin.java",
+      "src/main/java/net/mcreator/justspicing/init/JustSpicingModArmorRenderers.java",
+      "src/main/java/net/mcreator/justspicing/mixin/FurnaceResultSlotMixin.java",
+      "src/main/java/net/mcreator/justspicing/mixin/BlockItemMixin.java",
+      "src/main/resources/fabric.mod.json",
+      "src/main/java/net/mcreator/justspicing/mixin/ItemCraftingRemainderMixin.java",
+      "src/main/java/net/mcreator/justspicing/trigger/JustSpicingModTriggers.java",
+      "src/main/java/net/mcreator/justspicing/mixin/ServerPlayerDimensionMixin.java"
+    ]
   },
   "foldersRoot": {
     "name": "~",
