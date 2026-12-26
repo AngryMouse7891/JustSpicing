@@ -1,0 +1,21 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Smelting",
+    "recipeRetstackSize": 1,
+    "group": "just_spicing",
+    "unlockingItems": [
+      "CUSTOM:SpicedRawBeef"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 3.0,
+    "cookingTime": 220,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "smeltingInputStack": "CUSTOM:SpicedRawBeef",
+    "smeltingReturnStack": "CUSTOM:SpicedCookBeef",
+    "name": "spice_beef_cook_recipe",
+    "namespace": "mod"
+  }
+}
