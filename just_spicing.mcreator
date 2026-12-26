@@ -91,7 +91,10 @@
       "type": "villagertrade",
       "compiles": true,
       "locked_code": false,
-      "registry_name": "spice_bottle_trade"
+      "registry_name": "spice_bottle_trade",
+      "metadata": {
+        "files": []
+      }
     }
   ],
   "variable_elements": [],
@@ -119,6 +122,7 @@
   },
   "metadata": {
     "files": [
+      "src/main/java/net/mcreator/justspicing/init/JustSpicingModTrades.java",
       "src/main/java/net/mcreator/justspicing/init/JustSpicingModItems.java",
       "src/main/java/net/mcreator/justspicing/mixin/ItemStackMixin.java",
       "src/main/java/net/mcreator/justspicing/mixin/LivingEntityMixin.java",
