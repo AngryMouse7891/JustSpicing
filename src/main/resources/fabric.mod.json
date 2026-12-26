@@ -4,13 +4,13 @@
   "version": "1.0.0",
   "name": "Just Spicin'",
   "authors": [
-    "MCreator"
+    "AngryMouse7891"
   ],
   "contact": {
-    "homepage": "https://mcreator.net",
+    "homepage": "https://www.mcbbs.co/space-uid-199297.html",
     "sources": ""
   },
-  "license": "Not specified",
+  "license": "LGPL-3.0",
   "environment": "*",
   "entrypoints": {
     "main": [
