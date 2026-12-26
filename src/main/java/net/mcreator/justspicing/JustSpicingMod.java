@@ -5,6 +5,7 @@ import org.apache.logging.log4j.LogManager;
 
 import net.minecraft.server.TickTask;
 
+import net.mcreator.justspicing.init.JustSpicingModTrades;
 import net.mcreator.justspicing.init.JustSpicingModTabs;
 import net.mcreator.justspicing.init.JustSpicingModItems;
 import net.mcreator.justspicing.init.JustSpicingModFeatures;
@@ -28,6 +29,7 @@ public class JustSpicingMod implements ModInitializer {
 		LOGGER.info("Initializing JustSpicingMod");
 		JustSpicingModItems.load();
 		JustSpicingModTabs.load();
+		JustSpicingModTrades.registerTrades();
 		JustSpicingModFeatures.load();
 		tick();
 		// Start of user code block mod init

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "just_spicing",
+  "category": "misc",
+  "pattern": [
+    "a b"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:cooked_beef"
+    },
+    "b": {
+      "item": "just_spicing:spice_bottle"
+    }
+  },
+  "result": {
+    "id": "just_spicing:spiced_cook_beef",
+    "count": 1
+  }
+}

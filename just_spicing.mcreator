@@ -73,6 +73,25 @@
           "src/main/resources/data/just_spicing/advancement/recipes/spice_beef_cook_recipe.json"
         ]
       }
+    },
+    {
+      "name": "CookedBeefSpiceRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cooked_beef_spice_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/just_spicing/recipe/cooked_beef_spice_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "SpiceBottleTrade",
+      "type": "villagertrade",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "spice_bottle_trade"
     }
   ],
   "variable_elements": [],

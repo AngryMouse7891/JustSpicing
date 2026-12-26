@@ -1,0 +1,29 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "just_spicing",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "Items.COOKED_BEEF",
+      "",
+      "CUSTOM:SpiceBottle",
+      "",
+      "",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:SpicedCookBeef",
+    "name": "cooked_beef_spice_recipe",
+    "namespace": "mod"
+  }
+}
