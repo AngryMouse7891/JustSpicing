@@ -26,6 +26,9 @@ public class JustSpicingModTrades {
 		TradeOfferHelper.registerVillagerOffers(VillagerProfession.BUTCHER, 5, factories -> {
 			factories.add(new BasicTrade(new ItemStack(Items.EMERALD, 32), new ItemStack(JustSpicingModItems.SPICED_RAW_BEEF), new ItemStack(JustSpicingModItems.SPICED_COOK_BEEF), 10, 20, 0.05f));
 		});
+		TradeOfferHelper.registerVillagerOffers(VillagerProfession.FARMER, 2, factories -> {
+			factories.add(new BasicTrade(new ItemStack(Items.EMERALD, 10), ItemStack.EMPTY, new ItemStack(JustSpicingModItems.SPICE_BOTTLE), 10, 11, 0.05f));
+		});
 	}
 
 	private record BasicTrade(ItemStack price, ItemStack price2, ItemStack offer, int maxTrades, int xp, float priceMult) implements VillagerTrades.ItemListing {

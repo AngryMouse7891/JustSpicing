@@ -95,6 +95,16 @@
       "metadata": {
         "files": []
       }
+    },
+    {
+      "name": "SpiceBottleTradeFarmer",
+      "type": "villagertrade",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "spice_bottle_trade_farmer",
+      "metadata": {
+        "files": []
+      }
     }
   ],
   "variable_elements": [],
