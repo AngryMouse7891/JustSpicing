@@ -2,7 +2,7 @@
   "type": "minecraft:smelting",
   "group": "just_spicing",
   "category": "misc",
-  "experience": 3,
+  "experience": 6,
   "cookingtime": 220,
   "ingredient": {
     "item": "just_spicing:spiced_raw_beef"

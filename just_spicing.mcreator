@@ -111,7 +111,18 @@
       "type": "procedure",
       "compiles": true,
       "locked_code": false,
-      "registry_name": "spiced_cook_beef_eaten"
+      "registry_name": "spiced_cook_beef_eaten",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/justspicing/procedures/SpicedCookBeefEatenProcedure.java"
+        ]
+      }
     }
   ],
   "variable_elements": [],
