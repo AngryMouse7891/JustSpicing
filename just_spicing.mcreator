@@ -105,6 +105,13 @@
       "metadata": {
         "files": []
       }
+    },
+    {
+      "name": "SpicedCookBeefEaten",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "spiced_cook_beef_eaten"
     }
   ],
   "variable_elements": [],

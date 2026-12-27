@@ -32,6 +32,7 @@ public class JustSpicingMod implements ModInitializer {
 		JustSpicingModTrades.registerTrades();
 		JustSpicingModFeatures.load();
 		tick();
+		new net.mcreator.justspicing.procedures.SpicedCookBeefEatenProcedure();
 		// Start of user code block mod init
 		// End of user code block mod init
 	}
